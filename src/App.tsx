@@ -32,15 +32,17 @@ bg-gradient-to-r from-yellow-600  to-white">
       {/* دکه ها ی بالا ولی برای گوشی  */}
       <div className=" z-30 absolute flex items-center justify-center gap-4 flex-wrap px-4 bottom-10 ">
         <a
+        target="_blank"
           href="https://api.safir-rail.ir/"
           className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white  rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col p-4 gap-2">
           <svg className="size-9 top-0 mx-auto">
             <use href="#api"></use>
           </svg>
-            Api
+            وب سرویس
           
         </a>
           <a
+          target="_blank"
           href="https://agency.safir-rail.ir/login?redirect=%2F"
           className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white  rounded-2xl px-2 bg-red-900 w-28 sm:w-40  h-24 items-center justify-center text-center flex flex-col  p-4 gap-2 ">
             <svg className="size-9 top-0 mx-auto">
@@ -49,6 +51,7 @@ bg-gradient-to-r from-yellow-600  to-white">
             پنل مدیریت
           </a>
         <a
+        target="_blank"
         href=""
         className=" hover:text-blue-950 transition duration-300 mr-7 text-white border border-white rounded-2xl px-2 bg-red-900 w-28 sm:w-40  h-24 p-4 gap-2 items-center justify-centerflex flex-col text-center">
           <svg className="size-9 top-0 mx-auto">
@@ -57,6 +60,7 @@ bg-gradient-to-r from-yellow-600  to-white">
           پشتیبانی
         </a>
         <a
+        target="_blank"
         href=""
         className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2 bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col  p-4 gap-2">
           <svg className="size-9 top-0 mx-auto">
@@ -65,6 +69,7 @@ bg-gradient-to-r from-yellow-600  to-white">
           گزارشات
         </a>
         <a
+        target="_blank"
         href="https://docs.safir-rail.ir/"
         className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col  p-4 gap-2 ">
           <svg className="size-9 top-0 mx-auto">
@@ -73,6 +78,7 @@ bg-gradient-to-r from-yellow-600  to-white">
           راهنما
         </a>
         <a
+        target="_blank"
         href="https://crs.safir-rail.ir/en/auth/boxed-signin"
         className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col p-4 gap-2">
           <svg className="size-9 top-0 mx-auto">
