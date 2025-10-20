@@ -1,7 +1,7 @@
 function App() {
   return (
     <div className="relative flex items-center justify-center h-screen">
-      <video width="100%" autoPlay loop  muted className="h-full object-cover">
+      <video width="100%" autoPlay loop muted className="h-full object-cover">
         <source src="./videos/safir5.mp4" />
       </video>
       <img
@@ -23,50 +23,76 @@ bg-gradient-to-r from-yellow-600  to-white">
         </button>
         <button className=" hover:text-red-600 transition duration-300 mr-7">
           گزارشات
-        </button>
-        <button className=" hover:text-red-600 transition duration-300 mr-7 ">
+          </button>
+          <button className=" hover:text-red-600 transition duration-300 mr-7 ">
           راهنما
-        </button>
-      </div> */}
-
+          </button>
+          </div> */}
 
       {/* دکه ها ی بالا ولی برای گوشی  */}
       <div className=" z-30 absolute flex items-center justify-center gap-4 flex-wrap px-4 bottom-10 ">
-        <button className=" hover:text-blue-950 transition duration-300 mr-7 text-white border   border-white rounded-2xl px-2 bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2 ">
-          پشتیبانی
-          <svg className="size-10">
+        <a
+          href="https://api.safir-rail.ir/"
+          className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white  rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col p-4 gap-2">
+          <svg className="size-9 top-0 mx-auto">
+            <use href="#api"></use>
+          </svg>
+            Api
+          
+        </a>
+          <a
+          href="https://agency.safir-rail.ir/login?redirect=%2F"
+          className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white  rounded-2xl px-2 bg-red-900 w-28 sm:w-40  h-24 items-center justify-center text-center flex flex-col  p-4 gap-2 ">
+            <svg className="size-9 top-0 mx-auto">
+              <use href="#manage"></use>
+            </svg>
+            پنل مدیریت
+          </a>
+        <a
+        href=""
+        className=" hover:text-blue-950 transition duration-300 mr-7 text-white border border-white rounded-2xl px-2 bg-red-900 w-28 sm:w-40  h-24 p-4 gap-2 items-center justify-centerflex flex-col text-center">
+          <svg className="size-9 top-0 mx-auto">
             <use href="#pluse"></use>
           </svg>
-        </button>
-        <button className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2 bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2 ">
-          پنل مدیریت
-          <svg className="size-10">
-            <use href="#manage"></use>
-          </svg>
-        </button>
-        <button className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2 bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2">
-          گزارشات
-          <svg className="size-10">
+          پشتیبانی
+        </a>
+        <a
+        href=""
+        className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2 bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col  p-4 gap-2">
+          <svg className="size-9 top-0 mx-auto">
             <use href="#paper"></use>
           </svg>
-        </button>
-        <button className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2 ">
-          راهنما
-          <svg className="size-10">
+          گزارشات
+        </a>
+        <a
+        href="https://docs.safir-rail.ir/"
+        className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col  p-4 gap-2 ">
+          <svg className="size-9 top-0 mx-auto">
             <use href="#help"></use>
           </svg>
-        </button>
-        <button className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2">
-          نرم افزار آژانس
-          <svg className="size-10">
+          راهنما
+        </a>
+        <a
+        href="https://crs.safir-rail.ir/en/auth/boxed-signin"
+        className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2  bg-red-900 w-28 sm:w-40 h-24 items-center justify-center text-center flex flex-col p-4 gap-2">
+          <svg className="size-9 top-0 mx-auto">
             <use href="#pc"></use>
           </svg>
-        </button>
+          نرم افزار آژانس
+        </a>
       </div>
     </div>
-    //  w-[300px] h-24 bottom-24  items-center justify-center font-semibold text-center   
-      // color-white border-2 border-red-900 rounded-2xl bg-gradient-to-r from-yellow-600  to-white pt-4
+    //  w-[300px] h-24 bottom-24  items-center justify-center font-semibold text-center
+    // color-white border-2 border-red-900 rounded-2xl bg-gradient-to-r from-yellow-600  to-white pt-4
   );
 }
+      //  <a
+      //   href="https://agency.safir-rail.ir/login?redirect=%2F"
+      //   className=" hover:text-blue-950 text-white transition duration-300 mr-7 border border-white rounded-2xl px-2 bg-red-900 w-40 justify-center text-center flex items-center p-4 gap-2 ">
+      //     پنل مدیریت
+      //     <svg className="size-10">
+      //       <use href="#manage"></use>
+      //     </svg>
+      //   </a>
 
 export default App;
